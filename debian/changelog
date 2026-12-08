@@ -1,3 +1,9 @@
+libqtxdg (4.4.0-0ubuntu2) stonking; urgency=medium
+
+  * No-change rebuild for Qt 6.11.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 10 Sep 2026 11:31:16 +0200
+
 libqtxdg (4.4.0-0ubuntu1) stonking; urgency=medium
 
   [ Simon Quigley ]
